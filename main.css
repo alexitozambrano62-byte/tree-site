@@ -1,0 +1,17 @@
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    background: #0d1b2e;
+    color: white;
+    font-family:cursive;
+    font-size: 18px;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
