@@ -65,12 +65,6 @@ Made with HTML, CSS, JavaScript and Firebase for Hack Club Advent, Day 7.
 3. Pick a gift, write your name and a message, and send it.
 4. Your gift appears on the tree for everyone. Tap any gift to read its message.
 
-## Screenshot
-![Screenshot of the tree](screenshot.png)
-
-## Live site
-https://TU-USUARIO.github.io/NOMBRE-REPO/
-
 ## Built with
 HTML, CSS, JavaScript, Firebase Realtime Database. All art is hand-drawn by me.
 >>>>>>> 770518193461df1c064d907a2b24254a780c1e22
